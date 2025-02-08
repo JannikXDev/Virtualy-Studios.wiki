@@ -1,1 +1,1 @@
-Here u can see our origin and other stuff!
+Press a link u want to see.
